@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "incident_date": "2024-06-25T00:00:00Z",
-  "last_updated": "2026-11-30T06:42:05.055Z",
-  "days_elapsed": 888,
+  "last_updated": "2026-12-01T14:45:36.336Z",
+  "days_elapsed": 889,
   "total_documented_fatalities": 17,
   "officers_charged": 0,
   "officers_convicted": 0,
   "justice_delay_rate": "100%",
-  "accountability_metric": "888 Days Since 25 June 2024 — 0 Officers Charged",
+  "accountability_metric": "889 Days Since 25 June 2024 — 0 Officers Charged",
   "status_breakdown": {
     "active_ipoa_inquiry": 8,
     "odpp_review_or_inquest": 3,
